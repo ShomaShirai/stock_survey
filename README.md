@@ -6,6 +6,8 @@
 
 ```bash
 pip install -r requirements.txt
+
+
 ```
 
 Python 3.10+ が必要。依存: yfinance, pyyaml, numpy, pytest
@@ -172,6 +174,9 @@ Core (src/core/)
 ```bash
 # Docker で Neo4j を起動
 docker compose up -d
+
+# localhostへのアクセス
+http://localhost:7475/browser/
 
 # スキーマ初期化 + 既存データインポート
 python3 scripts/init_graph.py --rebuild
