@@ -5,9 +5,9 @@
 ## セットアップ
 
 ```bash
+pythom -m venv venv
+
 pip install -r requirements.txt
-
-
 ```
 
 Python 3.10+ が必要。依存: yfinance, pyyaml, numpy, pytest
